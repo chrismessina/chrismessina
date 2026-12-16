@@ -16,3 +16,4 @@ jobs:
           profile: chrismessina
           year: true
           time-zone: America/Los_Angeles
+          theme: hyperspace, hyperspace-light
