@@ -14,11 +14,6 @@ I offer product strategy, design, and [launch coaching](https://chrismessina.me/
 - ⚡ Fun fact: I invented the hashtag!
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="glancecard/profile-hyperspace.svg">
-  <img src="glancecard/profile-hyperspace-light.svg" width="880" alt="chrismessina's GitHub activity">
-</picture><br>
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="glancecard/year-hyperspace.svg">
   <img src="glancecard/year-hyperspace-light.svg" width="880" alt="chrismessina's year in review">
-</picture><br>
-<sub>Made with <a href="https://github.com/gfazioli/glancecard">glancecard</a> · refreshed daily</sub>
+</picture>
